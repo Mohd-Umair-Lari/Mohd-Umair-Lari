@@ -17,7 +17,6 @@ software across AI-assisted applications, backend systems, e-commerce, and secur
      Recommended size: 1500 × 500 px. Keep the design dark, clean, and readable.
 -->
 
-## About me
 
 - 🎓 Pursuing a B.Tech in Computer Science & Engineering (AI & ML).
 - 💻 Writing software and solving bugs since 2020.
