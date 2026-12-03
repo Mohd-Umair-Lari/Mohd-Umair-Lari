@@ -24,7 +24,7 @@ software across AI-assisted applications, backend systems, e-commerce, and secur
 - 🔐 Exploring vulnerability assessment and security automation.
 - 🚀 Learning by building, testing, and shipping useful products.
 
-## Featured projects
+## Projects
 
 | Project | What it is | Repository |
 | --- | --- | --- |
