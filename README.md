@@ -33,6 +33,7 @@ software across AI-assisted applications, backend systems, e-commerce, and secur
 | **Offer-Bridge** | A Next.js marketplace connecting buyers with cardholders for credit-card offers, with matching, Razorpay payment workflows, tracking, notifications, and refund handling. | [View repository](https://github.com/Mohd-Umair-Lari/Offer-Bridge) |
 | **Lari-Industries** | A full-stack Next.js e-commerce application for industrial leather safety equipment and related products, including catalog, checkout, Razorpay integration, and deployment configuration. | [View repository](https://github.com/Mohd-Umair-Lari/Lari-Industries) |
 
+
 ## Tech stack
 
 ### Languages and frameworks
@@ -62,6 +63,8 @@ software across AI-assisted applications, backend systems, e-commerce, and secur
 
 > The stack above reflects technologies visible in the supplied repositories and the original profile draft. It is intentionally not a complete list of every dependency.
 
+<div align="center">
+
 ## 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=Mohd-Umair-Lari&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=Mohd-Umair-Lari&theme=dark&hide_border=false)<br/>
@@ -69,6 +72,8 @@ software across AI-assisted applications, backend systems, e-commerce, and secur
 
 ---
 [![](https://komarev.com/ghpvc/?username=Mohd-Umair-Lari&icon=0&color=0)](https://visitcount.itsvg.in)
+
+</div>
 
 ## Connect
 
